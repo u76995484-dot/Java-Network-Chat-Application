@@ -1,0 +1,7 @@
+DELIVERY CHECKLIST
+1. Install JDK 8 or newer.
+2. Run build.bat and confirm BUILD SUCCESSFUL.
+3. Run run-server.bat.
+4. Start two GUI clients; register two accounts and test public/private messages.
+5. Include the complete project folder when submitting. Do not include data/ or out/ unless requested.
+6. Upload the project source to your GitHub repository.
